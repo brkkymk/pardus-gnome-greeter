@@ -196,6 +196,99 @@
             {
                 "schema": "org.gnome.shell.extensions.arcmenu",
                 "key": "vert-separator",
+                "value": true
+            },
+            {
+            	"schema": "org.gnome.shell.extensions.arcmenu",
+            	"key": "menu-height",
+            	"value": 650
+            },
+            {
+                "schema": "org.gnome.shell.extensions.dash-to-panel",
+                "key": "show-activities-button",
+                "value": false
+            },
+            {
+                "schema": "org.gnome.shell.extensions.dash-to-panel",
+                "key": "show-apps-button-visible",
+                "value": false
+            },
+            {
+                "schema": "org.gnome.shaell.extensions.dash-to-panel",
+                "key": "show-apps-icon-file",
+                "value": "/usr/share/pardus/gnome-settings/start-pardus-gnome-25.svg"
+            }
+        ]
+    },
+    "11": {
+        "enable": [
+            "dash-to-panel@jderose9.github.com",
+            "arcmenu@arcmenu.com",
+            "blur-my-shell@aunetx",
+            "date-menu-formatter@marcinjakubowski.github.com"
+        ],
+        "disable": [
+            "dash-to-dock@micxgx.gmail.com"
+        ],
+        "config": [
+            {
+                "schema": "org.gnome.shell.extensions.date-menu-formatter",
+                "key": "formatter",
+                "value": "02_original"
+            },
+            {
+                "schema": "org.gnome.shell.extensions.date-menu-formatter",
+                "key": "font-size",
+                "value": 11
+            },
+            {
+                "schema": "org.gnome.shell.extensions.date-menu-formatter",
+                "key": "pattern",
+                "value": "kk:mm\\ndd.MM.y"
+            },
+            {
+                "schema": "org.gnome.shell.extensions.date-menu-formatter",
+                "key": "apply-all-panels",
+                "value": true
+            },
+            {
+                "schema": "org.gnome.shell.extensions.dash-to-panel",
+                "key": "dot-position",
+                "value": "BOTTOM"
+            },
+            {
+                "schema": "org.gnome.shell.extensions.dash-to-panel",
+                "key": "multi-monitors",
+                "value": false
+            },
+            {
+                "schema": "org.gnome.shell.extensions.arcmenu",
+                "key": "button-padding",
+                "value": -1
+            },
+            {
+                "schema": "org.gnome.shell.extensions.arcmenu",
+                "key": "custom-menu-button-icon-size",
+                "value": 40.0
+            },
+            {
+                "schema": "org.gnome.shell.extensions.arcmenu",
+                "key": "distro-icon",
+                "value": 20
+            },
+            {
+                "schema": "org.gnome.shell.extensions.arcmenu",
+                "key": "menu-button-icon",
+                "value": "Distro_Icon"
+            },
+            {
+                "schema": "org.gnome.shell.extensions.arcmenu",
+                "key": "menu-layout",
+                "value": "11"
+            },
+            {
+                "schema": "org.gnome.shell.extensions.arcmenu",
+                "key": "vert-separator",
                 "value": false
             },
             {
@@ -207,6 +300,11 @@
                 "schema": "org.gnome.shell.extensions.dash-to-panel",
                 "key": "show-apps-button-visible",
                 "value": false
+            },
+            {
+            	"schema": "org.gnome.shell.extensions.dash-to-panel",
+            	"key": "panel-element-positions",
+            	"value": "{"LEN-0x00000001":[{"element":"showAppsButton","position":"centered"},{"element":"activitiesButton","position":"stackedBR","visible":false},{"element":"leftBox","position":"stackedTL","visible":true},{"element":"taskbar","position":"stackedTL","visible":true},{"element":"centerBox","position":"stackedBR","visible":true},{"element":"rightBox","position":"stackedTL","visible":true},{"element":"dateMenu","position":"stackedTL","visible":true},{"element":"systemMenu","position":"stackedTL","visible":true},{"element":"desktopButton","position":"stackedTL","visible":true}]}"
             },
             {
                 "schema": "org.gnome.shell.extensions.dash-to-panel",
