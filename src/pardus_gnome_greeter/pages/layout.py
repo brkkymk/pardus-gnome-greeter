@@ -97,12 +97,13 @@ class LayoutPage(Adw.PreferencesPage):
             'mac': {'name': _('Mac Style'), 'description': _('macOS-like interface with dock at bottom')},
             'ubuntu': {'name': _('Ubuntu Style'), 'description': _('Ubuntu Unity-like experience')},
             '10': {'name': _('10'), 'description': _('Windows 10 taskbar layout')},
+            '11': {'name': _('11'), 'description': _('Windows 11 taskbar layout')},
             'xp': {'name': _('XP'), 'description': _('Classic Windows XP experience')},
             'pardus': {'name': _('Pardus Style'), 'description': _('Custom Pardus desktop layout')}
         }
         
         # Fixed 2x3 grid layout
-        layout_order = ['gnome', 'mac', 'ubuntu', '10', 'xp', 'pardus']
+        layout_order = ['gnome', 'mac', 'ubuntu', '10', '11', 'xp', 'pardus']
         
         row, col = 0, 0
         for layout_name in layout_order:
