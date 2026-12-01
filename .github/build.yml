@@ -1,0 +1,34 @@
+
+name: Pardus GNOME Greeter Build
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+
+    steps:
+      - name: Kaynak kodunu indir
+        uses: actions/checkout@v4
+
+      - name: Bağımlılıkları yükle
+        run: |
+          sudo apt update
+          sudo apt install -y \
+            meson ninja-build build-essential \
+            libglib2.0-dev libgtk-3-dev \
+            pkg-config gettext
+
+      - name: Meson yapılandırması
+        run: meson setup build
+
+      - name: Derle
+        run: meson compile -C build
+
+      - name: Derleme dosyalarını sakla
+        uses: actions/upload-artifact@v4
+        with:
+          name: pardus-gnome-greeter
+          path: build/
