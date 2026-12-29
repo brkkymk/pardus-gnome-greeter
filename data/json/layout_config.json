@@ -304,7 +304,7 @@
             {
             	"schema": "org.gnome.shell.extensions.dash-to-panel",
             	"key": "panel-element-positions",
-            	"value": "{"LEN-0x00000001":[{"element":"showAppsButton","position":"centered"},{"element":"activitiesButton","position":"stackedBR","visible":false},{"element":"leftBox","position":"stackedTL","visible":true},{"element":"taskbar","position":"stackedTL","visible":true},{"element":"centerBox","position":"stackedBR","visible":true},{"element":"rightBox","position":"stackedTL","visible":true},{"element":"dateMenu","position":"stackedTL","visible":true},{"element":"systemMenu","position":"stackedTL","visible":true},{"element":"desktopButton","position":"stackedTL","visible":true}]}"
+            	"value": "{\"LEN-0x00000001\":[{\"element\":\"showAppsButton\",\"position\":\"centered\"},{\"element\":\"activitiesButton\",\"position\":\"stackedBR\",\"visible\":false},{\"element\":\"leftBox\",\"position\":\"stackedTL\",\"visible\":true},{\"element\":\"taskbar\",\"position\":\"stackedTL\",\"visible\":true},{\"element\":\"centerBox\",\"position\":\"stackedBR\",\"visible\":true},{\"element\":\"rightBox\",\"position\":\"stackedTL\",\"visible\":true},{\"element\":\"dateMenu\",\"position\":\"stackedTL\",\"visible\":true},{\"element\":\"systemMenu\",\"position\":\"stackedTL\",\"visible\":true},{\"element\":\"desktopButton\",\"position\":\"stackedTL\",\"visible\":true}]}"
             },
             {
                 "schema": "org.gnome.shell.extensions.dash-to-panel",
